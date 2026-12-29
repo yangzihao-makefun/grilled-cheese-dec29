@@ -10,10 +10,10 @@ import os
 # Gruyere for the pull, sharp cheddar for the bite; grating
 # both matters more than the exact brands.
 line = (
-    "Spread mayonnaise on the outsides of two thick sourdough "
-    "slices, fill with grated Gruyere and sharp cheddar plus a "
-    "whisper of Dijon, cook low and slow 3 minutes a side under "
-    "a lid, rest 1 minute, then pull apart."
+    "Mayonnaise the outsides of two thick sourdough slices, "
+    "fill with grated Gruyere, sharp cheddar and Dijon, cook "
+    "low 3 minutes a side under a lid, rest 1 minute, then "
+    "pull apart."
 )
 
 assert len(line) <= 200
